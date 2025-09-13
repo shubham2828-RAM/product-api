@@ -19,7 +19,7 @@ public class DataLoader implements CommandLineRunner {
             productRepository.save(new Product("iPhone 17", "Latest Apple smartphone", 85499.99));
             productRepository.save(new Product("Samsung Galaxy S25", "Android flagship phone", 130500.99));
             productRepository.save(new Product("MacBook Pro", "Apple laptop for professionals", 192900.99));
-            productRepository.save(new Product("Dell XPS", "Windows ultrabook", 99900.99));
+            productRepository.save(new Product("Dell Aspire", "Windows ultrabook", 99900.99));
 
             System.out.println("Sample data loaded successfully!");
         }
